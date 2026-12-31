@@ -40,11 +40,9 @@ The system teaches itself.
 - Courses are structured pattern explanations
 - Videos are automated from courses
 
-## Installation (Coming Soon)
+## Installation
 
-```bash
-pip install repo-pattern-analyzer
-```
+It can't be installed: this repository holds its description and no program yet.
 
 ### Claude Code Setup
 
